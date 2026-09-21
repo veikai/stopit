@@ -21,9 +21,9 @@ threading_globs = {
 
 def suite():  # Func for setuptools.setup(test_suite=xxx)
     test_suite = unittest.TestSuite()
-    test_suite.addTest(doctest.DocFileSuite('README.rst', globs=signaling_globs))
+    test_suite.addTest(doctest.DocFileSuite('README.rst', globs=threading_globs))
     if os.name == 'posix':  # Other OS have no support for signal.SIGALRM
-        test_suite.addTest(doctest.DocFileSuite('README.rst', globs=threading_globs))
+        test_suite.addTest(doctest.DocFileSuite('README.rst', globs=signaling_globs))
     return test_suite
 
 if __name__ == '__main__':

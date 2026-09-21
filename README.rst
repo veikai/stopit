@@ -28,8 +28,8 @@ This module provides:
 
 - two decorators that may stop its decorated callables on timeout.
 
-Developed and tested with CPython 2.6, 2.7, 3.3 and 3.4 on MacOSX. Should work
-on any OS (xBSD, Linux, Windows) except when explicitly mentioned.
+Developed and tested with CPython 3.8 through 3.12. Should work on any OS
+(xBSD, Linux, Windows) except when explicitly mentioned.
 
 .. note::
 
@@ -323,8 +323,8 @@ Comparing thread based and signal based timeout control
        converted into a timeout of zero second!
 
    * - Supported platforms
-     - Any CPython 2.6, 2.7 or 3.3 on any OS with threading support.
-     - Any Python 2.6, 2.7 or 3.3 with ``signal.SIGALRM`` support. This
+     - CPython 3.8 through 3.12 on any OS with threading support.
+     - Python 3.8 through 3.12 with ``signal.SIGALRM`` support. This
        excludes Windows boxes
 
 Known issues

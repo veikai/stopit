@@ -1,6 +1,13 @@
 Changes log
 ===========
 
+1.1.3 - 2026-09-21
+------------------
+
+* Added Python 3.12 support and modern Python package metadata.
+* Removed the runtime dependency on ``pkg_resources``.
+* Fixed the test suite selection for platforms without ``SIGALRM``.
+
 1.1.2 - 2018-02-09
 ------------------
 
